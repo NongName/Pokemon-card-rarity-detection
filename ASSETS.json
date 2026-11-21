@@ -3,7 +3,7 @@
   "sha256": {
     "models/card_front_yolo11n.pt": "f40237f58f4f24080f57b388f722082b5a685f904ac9e036854f3d1e9b157258",
     "data/index/labels.csv": "00d52d5d8346e1d5d1d0fd6a677fd3c4dd9db784e345dddb7745f0d1f7b84987",
-    "data/index/manifest.json": "62fc03384f3a2057747eeb61b4687fc9b33bee4972fbb824f280519bbb287996",
+    "data/index/manifest.json": "fd9fc0487beb4f9b0821e9b6f6a6917ccb6f73ac06b690d7c5419cd3131ddd2d",
     "data/index/features-554d65d60f81.npz": "c8e88e8d55813d8638b02db48b66c4fc87b61307e0094e910ed17931ab8b329a",
     "data/metadata/sv4.json": "bd07ee713800dc7d95ed824a21cb76aac1ac36530c384d3cc3d17a09380d9e1c",
     "data/metadata/sv8.json": "0e34c4013cbdd1808d0b51d52295c8f17dd50f871660b00880bf7c9c757c1105",
