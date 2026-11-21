@@ -1,0 +1,22 @@
+วิธีแก้ฟอนต์วรรณยุกต์ลอย-จม
+
+ฟอนต์ภาษาไทยจะมีการใช้คำสั่ง (Script) ในการแสดงผลสระ-วรรณยุกต์ 
+เพื่อการแสดงผลอย่างถูกต้อง ผู้ใช้งานควรเปิดคำสั่งเหล่านั้นผ่านโปรแกรมที่ใช้งาน
+
+สามารถดูวิธีแก้ปัญหาสระ, วรรณยุกต์ลอยหรือจม หรือแสดงผลผิดตำแหน่ง ได้ที่
+www.fontcraftstudio.com/fontsetup
+
+——————————————————————————————
+
+Fixing Floating or Sunk Thai Vowels and Tone Marks
+
+Thai fonts use script-based OpenType features to correctly position vowels and tone marks.
+
+For proper rendering, users should enable these script features through the software or application they are using.
+
+For instructions on how to fix floating or sunk vowels and tone marks, as well as vowels and tone marks appearing in incorrect positions, please visit:
+
+www.fontcraftstudio.com/fontsetup
+
+
+CopyrightⒸ Fontcraft

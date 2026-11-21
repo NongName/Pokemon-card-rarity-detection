@@ -1,0 +1,11 @@
+{
+  "model": "models/card_front_yolo11n.pt",
+  "run": "runs/card_front_yolo11n",
+  "initial_weights": "pretrained/yolo11n.pt",
+  "method": "supervised transfer learning",
+  "classes": {
+    "0": "card_front"
+  },
+  "device": "mps",
+  "training_seconds": 21793.99196600914
+}

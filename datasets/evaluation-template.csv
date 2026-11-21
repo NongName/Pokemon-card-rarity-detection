@@ -1,0 +1,9 @@
+path,tier,shape,count,color,lighting,mode
+photos/card01.jpg,Common,circle,1,black,well-lit,photo
+photos/card02.jpg,Uncommon,diamond,1,black,angled,photo
+photos/card03.jpg,Rare,star,1,black,well-lit,photo
+photos/card04.jpg,Double Rare,star,2,black,well-lit,photo
+photos/card05.jpg,Ultra Rare,star,2,silver,glare,photo
+photos/card06.jpg,Illustration Rare,star,1,gold,well-lit,photo
+photos/card07.jpg,Special Illustration Rare,star,2,gold,well-lit,photo
+photos/card08.jpg,Hyper Rare,star,3,gold,well-lit,photo

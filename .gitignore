@@ -1,0 +1,24 @@
+# Local environments and caches
+.venv*/
+__pycache__/
+.pytest_cache/
+.cache/
+.DS_Store
+*.pyc
+*.log
+# Credentials stay outside Git
+.streamlit/secrets.toml
+.env
+.env.*
+!.env.example
+# Local outputs and raw training photographs
+reports/
+archive/
+exports/
+datasets/card_detector_photos/
+training/yolo_card_detector/dataset/
+training/yolo_card_detector/runs/
+training/yolo_card_detector/chaos-training-*/
+training/yolo_card_detector/.ultralytics/
+training/yolo_card_detector/.matplotlib/
+# Runtime model, selected reference images and index ARE intentionally included.
