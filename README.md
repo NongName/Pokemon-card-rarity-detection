@@ -1,23 +1,66 @@
-# Pokemon card rarity detection
+# Pokemon Detective Rarity Card
 
 A Python / Streamlit application for detecting a Pokémon card front in an uploaded photo or live camera, correcting its perspective, and estimating its rarity. The interface is named **Detective Pokémon**.
 
-## Run on your computer
+## Download and extract
 
-Install **Python 3.12** and download this complete repository (GitHub **Code → Download ZIP**, then extract it). The trained model and reference library are included; running the app does not require retraining.
+1. Open this repository and choose **Code → Download ZIP**. If the repository is private, sign in to a GitHub account that has access, or ask the owner to send you the ZIP.
+2. Extract the **entire ZIP** to a normal folder. On Windows, right-click it and choose **Extract All**. Do not run the app from inside the ZIP viewer.
+3. Open the extracted project folder containing `app.py`, `SETUP_WINDOWS.bat`, and `requirements.txt`.
+4. Install **Python 3.12** from <https://www.python.org/downloads/>. On Windows, enable the installer option to add Python to PATH if offered.
 
-```sh
-python -m venv .venv
-# macOS / Linux:
-source .venv/bin/activate
-# Windows PowerShell instead:
-# .venv\Scripts\Activate.ps1
-python -m pip install --upgrade pip
-python -m pip install -r requirements.txt
-python -m streamlit run app.py
+The trained detector, reference index, and all **2,766 reference card images** are included. You do not need to retrain the model or connect to the author's Mac. The first setup needs internet access and additional disk space to download Python libraries, including PyTorch.
+
+## Windows quick start
+
+1. Double-click **`SETUP_WINDOWS.bat`** once. Wait for **Setup complete**; the first installation can take several minutes.
+2. Double-click **`START_WINDOWS.bat`** to start the app.
+3. Open **<http://localhost:8501>** in a browser on the same computer.
+4. Keep the command window open while using the app. Press **Ctrl+C** to stop it.
+
+For later sessions, double-click **`START_WINDOWS.bat`**. Run setup again if the dependency files change or you move the project folder; Python environments are specific to their location and computer.
+
+`SETUP_WINDOWS.bat` creates a local `.venv-web` environment and installs `requirements.txt`. `START_WINDOWS.bat` uses that environment directly, so PowerShell activation is not required. **`sh run.sh` is for macOS/Linux; use the `.bat` files on Windows.**
+
+If double-click setup fails, open Command Prompt in the extracted folder and run:
+
+```bat
+py -3.12 setup_environment.py
+.venv-web\Scripts\python.exe -m streamlit run app.py --server.address 127.0.0.1
 ```
 
-Open the local address printed by Streamlit, normally http://localhost:8501. On Debian/Ubuntu, install the system packages listed in `packages.txt` if OpenCV reports missing system libraries.
+If `py` is unavailable, use `python setup_environment.py` with Python 3.12 installed and available on PATH.
+
+## macOS and Linux quick start
+
+Open Terminal in the extracted project folder. Set up once:
+
+```sh
+python3.12 setup_environment.py
+```
+
+Then start the app:
+
+```sh
+sh run.sh
+```
+
+Open **<http://localhost:8501>**. Keep Terminal open; press **Ctrl+C** to stop. After setup, use `sh run.sh` to start future sessions. This script starts the app; it does not install dependencies.
+
+On Debian/Ubuntu, install the system packages listed in `packages.txt` if OpenCV reports missing system libraries.
+
+## First use and troubleshooting
+
+- Select **Dataset example**, choose a card, and click **Analyze card** for a first check. You can also upload a clear photo with all four card corners visible.
+- For camera input, open the localhost address on the same computer, allow camera permission, press **START**, and click **Analyze detected card**. Camera availability and network behaviour depend on the browser and computer.
+- If setup reports the wrong Python version, install Python **3.12** and rerun setup. If a partial `.venv-web` folder remains from a failed setup or another computer, rename that environment folder and run setup again.
+- If port **8501** is already in use, stop the other app instance before starting another.
+- If a camera is unavailable, use **Upload photo** or **Dataset example**.
+- The app can run on **CPU**; an Apple GPU is used when available. A separate GPU or the author's running computer is not required.
+- Local startup and processing have been checked on macOS with installed dependencies. Setup command construction is tested for Windows, macOS, and Linux; first-time installation on a real Windows/Linux computer has not been verified.
+
+`localhost` runs on your own computer. Downloading the source and starting it does not publish a shared online website.
+
 
 ## Deploy to Streamlit Community Cloud
 
