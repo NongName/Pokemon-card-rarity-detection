@@ -1,0 +1,88 @@
+{
+  "description": "Portable summary of recorded project evaluations; detection metrics are not rarity accuracy.",
+  "active_checkpoint": {
+    "path": "models/card_front_yolo11n.pt",
+    "sha256": "f40237f58f4f24080f57b388f722082b5a685f904ac9e036854f3d1e9b157258"
+  },
+  "checkpoint_selection": {
+    "criterion": "Higher unchanged real-photo validation mAP50-95; test not used for selection",
+    "candidate_promoted": false
+  },
+  "matched_real_photo_detection": {
+    "baseline": {
+      "val": {
+        "metrics/precision(B)": 0.9989650678795885,
+        "metrics/recall(B)": 1.0,
+        "metrics/mAP50(B)": 0.995,
+        "metrics/mAP50-95(B)": 0.8498087474937837,
+        "fitness": 0.8498087474937837
+      },
+      "test": {
+        "metrics/precision(B)": 1.0,
+        "metrics/recall(B)": 0.999862973671464,
+        "metrics/mAP50(B)": 0.995,
+        "metrics/mAP50-95(B)": 0.8214450349794324,
+        "fitness": 0.8214450349794324
+      }
+    },
+    "chaos": {
+      "val": {
+        "metrics/precision(B)": 0.9992937614610058,
+        "metrics/recall(B)": 1.0,
+        "metrics/mAP50(B)": 0.995,
+        "metrics/mAP50-95(B)": 0.8341507587958317,
+        "fitness": 0.8341507587958317
+      },
+      "test": {
+        "metrics/precision(B)": 0.9992660504942323,
+        "metrics/recall(B)": 1.0,
+        "metrics/mAP50(B)": 0.995,
+        "metrics/mAP50-95(B)": 0.8054275472349077,
+        "fitness": 0.8054275472349077
+      }
+    }
+  },
+  "unique_photo_split": {
+    "train": {
+      "total": 765,
+      "fronts": 439,
+      "back_negatives": 326
+    },
+    "validation": {
+      "total": 150,
+      "fronts": 84,
+      "back_negatives": 66
+    },
+    "test": {
+      "total": 121,
+      "fronts": 70,
+      "back_negatives": 51
+    }
+  },
+  "diagnostics": {
+    "corner_refinement": {
+      "photos": 8,
+      "algorithmically_verified": 7,
+      "rarity_decisions": 6,
+      "uncertain": 2,
+      "limitation": "Development diagnostic, not independent manually annotated corner accuracy."
+    },
+    "reference_regression": {
+      "scan_cases": 32,
+      "scan_fused_correct": 32,
+      "synthetic_cases": 32,
+      "synthetic_fused_correct": 32,
+      "limitation": "Historical reference-derived scan/contour checks, not unseen-phone-photo accuracy."
+    },
+    "software": {
+      "passed": 50,
+      "tested_source_commit": "b84a573e6e4c9182c181d36076707cb53a5f2f15",
+      "scope": "Processing, UI state, paths and setup commands; no real Windows/Linux installation or real-webcam benchmark."
+    }
+  },
+  "provenance": {
+    "comparison": "reports/chaos_finetune/selection.json in the full research project; summarized in docs/REFINEMENT_AND_CHAOS.md in this repository.",
+    "geometry": "reports/crop_refinement/verification.json in the full research project.",
+    "reference_checks": "reports/evaluations/smoke/verification.json in the full research project."
+  }
+}
